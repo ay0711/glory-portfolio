@@ -1,0 +1,55 @@
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#1a1a1a;background:#fff}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px}
+        header{padding:40px 0;border-bottom:1px solid #e0e0e0}
+        .header-content{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+        .logo{font-size:24px;font-weight:700;letter-spacing:-1px}
+        .logo span{color:#ff6b35}
+        .availability{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500}
+        .dot{width:8px;height:8px;background:#22c55e;border-radius:50%}
+        .hero{padding:80px 0}
+        h1{font-size:clamp(40px,8vw,80px);line-height:1;font-weight:700;letter-spacing:-2px;margin-bottom:20px}
+        .name-highlight{color:#ff6b35}
+        .subtitle{font-size:20px;color:#666;max-width:600px;margin-bottom:30px}
+        .tools-tag{display:flex;gap:15px;flex-wrap:wrap}
+        .tool-badge{padding:8px 16px;border-radius:20px;font-size:14px;font-weight:500}
+        .canva{background:#e0f7fa;color:#006064}
+        .pixellab{background:#fff3e0;color:#e65100}
+        .pinterest{background:#ffebee;color:#c62828}
+        section{padding:60px 0;border-bottom:1px solid #e0e0e0}
+        h2{font-size:32px;font-weight:700;margin-bottom:30px;letter-spacing:-1px}
+        .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+        .tool-card{padding:30px;border:1px solid #e0e0e0;border-radius:12px}
+        .tool-card.canva-card h3{color:#006064}
+        .tool-card.pixellab-card h3{color:#e65100}
+        .tool-card.pinterest-card h3{color:#c62828}
+        .tool-card h3{font-size:24px;margin-bottom:10px}
+        .proficiency{margin-top:20px}
+        .proficiency-bar{height:6px;background:#e0e0e0;border-radius:3px;margin-top:8px}
+        .proficiency-fill{height:100%;border-radius:3px}
+        .canva-fill{background:#00c4cc;width:95%}
+        .pixellab-fill{background:#ff6b35;width:90%}
+        .pinterest-fill{background:#e60023;width:92%}
+        .work-placeholder{padding:60px;border:2px dashed #ccc;border-radius:12px;text-align:center;color:#666}
+        .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;margin-top:30px}
+        .project-slot{aspect-ratio:4/3;border:1px solid #e0e0e0;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#999;font-size:14px}
+        .process-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
+        .step{padding:20px 0}
+        .step-number{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:15px;color:#fff}
+        .step:nth-child(1) .step-number{background:#e60023}
+        .step:nth-child(2) .step-number{background:#00c4cc}
+        .step:nth-child(3) .step-number{background:#ff6b35}
+        .step:nth-child(4) .step-number{background:#1a1a1a}
+        .contact-content{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+        @media(max-width:768px){.contact-content{grid-template-columns:1fr}}
+        .contact-info h3{font-size:24px;margin-bottom:20px}
+        .contact-item{margin-bottom:20px}
+        .contact-item label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#666;margin-bottom:5px}
+        .contact-item p{font-size:18px;font-weight:500}
+        form{display:flex;flex-direction:column;gap:20px}
+        input,textarea,select{padding:12px 16px;border:1px solid #ccc;border-radius:6px;font-family:inherit;font-size:16px}
+        input:focus,textarea:focus,select:focus{outline:none;border-color:#ff6b35}
+        button{padding:14px 28px;background:#1a1a1a;color:#fff;border:none;border-radius:6px;font-size:16px;font-weight:500;cursor:pointer;transition:background 0.2s}
+        button:hover{background:#ff6b35}
+        footer{padding:40px 0;text-align:center;color:#666;font-size:14px}
+        .footer-tools{display:flex;justify-content:center;gap:20px;margin-top:10px;font-weight:500}
